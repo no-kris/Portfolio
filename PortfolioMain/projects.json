@@ -40,13 +40,13 @@
       "name": "We Pray",
       "tech": "Python • Flask • Jinja • CSS • SQLAlchemy • Supabase",
       "description": "A prayer request platform where users can submit, share, and support prayer needs in a community centered around compassion.",
-      "link": "https://wepray.faith/"
+      "link": "https://pray-net.vercel.app/"
     },
     {
       "name": "Daily Bread Journal",
       "tech": "React • JavaScript • CSS • HTML • Supabase",
       "description": "A prayer journaling web app that encourages daily reflection and tracking to deepen one's relationship with God.",
-      "link": "https://dailybreadjournal.life/"
+      "link": "https://dailybreadjournal.netlify.app/"
     }
   ]
 }
